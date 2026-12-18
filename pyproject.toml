@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "exactlp"
+version = "1.0.0"
+description = "Exact rational linear programming solver (two-phase simplex, Bland's rule, shadow prices)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["linear-programming", "simplex", "optimization", "exact-arithmetic"]
+
+[project.scripts]
+exactlp = "exactlp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

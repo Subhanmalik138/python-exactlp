@@ -1,0 +1,10 @@
+{
+  "name": "production planning",
+  "sense": "max",
+  "objective": {"chairs": 3, "tables": 5},
+  "constraints": [
+    {"name": "timber", "coefficients": {"chairs": 1}, "sense": "<=", "rhs": 4},
+    {"name": "finishing", "coefficients": {"tables": 2}, "sense": "<=", "rhs": 12},
+    {"name": "labour", "coefficients": {"chairs": 3, "tables": 2}, "sense": "<=", "rhs": 18}
+  ]
+}

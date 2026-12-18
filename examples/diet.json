@@ -1,0 +1,9 @@
+{
+  "name": "diet problem",
+  "sense": "min",
+  "objective": {"oats": 2, "milk": 3},
+  "constraints": [
+    {"name": "protein", "coefficients": {"oats": 1, "milk": 1}, "sense": ">=", "rhs": 4},
+    {"name": "calcium", "coefficients": {"oats": 1, "milk": 3}, "sense": ">=", "rhs": 6}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "blending with an exact fractional optimum",
+  "sense": "max",
+  "objective": {"blend_a": 1},
+  "constraints": [
+    {"name": "tank", "coefficients": {"blend_a": 3}, "sense": "=", "rhs": 1}
+  ]
+}
